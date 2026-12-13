@@ -1,0 +1,256 @@
+# ============================================================
+#  DailyStreak – indstillinger
+# ============================================================
+
+# Tidszone. Bestemmer hvornår en ny dag starter (kl. 00:00 i denne tidszone).
+timezone: "Europe/Copenhagen"
+
+# Hvor mange minutter spilleren SKAL have spillet i dag, før belønningen kan hentes.
+# (Sæt til 0 eller 1 hvis du vil teste.)
+required-minutes: 10
+
+# Åbn menuen automatisk, når spilleren joiner.
+open-on-join: true
+
+# Hvor mange sekunder efter join menuen åbner.
+open-delay-seconds: 2
+
+# Hvor mange dage belønningerne kører, før de starter forfra på Dag 1.
+# Dagsnumrene stiger stadig (Dag 29, 30...), men belønningerne starter forfra.
+# Du kan lave flere dage ved at tilføje flere dage nedenunder og hæve tallet her.
+cycle-days: 28
+
+# ------------------------------------------------------------
+#  BELØNNINGER
+#
+#  Hver uge får en halv gang mere end Dag 1-belønningerne:
+#
+#  Uge 1 = Dag 1-7    (1x)    fx Dag 1  = $100
+#  Uge 2 = Dag 8-14   (1,5x)  fx Dag 8  = $150
+#  Uge 3 = Dag 15-21  (2x)    fx Dag 15 = $200
+#  Uge 4 = Dag 22-28  (2,5x)  fx Dag 22 = $250
+#
+#  Misser spilleren en dag, nulstilles streaken til Dag 1.
+#
+#  name:     Titel på belønningen (MiniMessage-farver)
+#  icon:     Item der vises i menuen (Minecraft material-navn)
+#  lines:    Linjerne der vises under "Belønning:" i menuen
+#  commands: Køres fra konsollen. %player% = spillerens navn
+#            (bruges i stedet for @s, som ikke virker fra konsollen).
+#            Skriv uden "/" foran.
+#
+#  Tip: Tal der ikke går op afrundes til nærmeste hele tal.
+# ------------------------------------------------------------
+rewards:
+
+  # ===================== UGE 1 – Dag 1-7 (1x) =====================
+  1:
+    name: "<green>$100"
+    icon: GOLD_NUGGET
+    lines:
+      - "<green>$100"
+    commands:
+      - "eco give %player% 100"
+  2:
+    name: "<green>$250"
+    icon: GOLD_INGOT
+    lines:
+      - "<green>$250"
+    commands:
+      - "eco give %player% 250"
+  3:
+    name: "<white>64 Jern"
+    icon: IRON_INGOT
+    lines:
+      - "<white>64x Jern"
+    commands:
+      - "give %player% minecraft:iron_ingot 64"
+  4:
+    name: "<green>$500"
+    icon: GOLD_BLOCK
+    lines:
+      - "<green>$500"
+    commands:
+      - "eco give %player% 500"
+  5:
+    name: "<green>$1.000"
+    icon: EMERALD
+    lines:
+      - "<green>$1.000"
+    commands:
+      - "eco give %player% 1000"
+  6:
+    name: "<aqua>10 Diamanter"
+    icon: DIAMOND
+    lines:
+      - "<aqua>10x Diamanter"
+    commands:
+      - "give %player% minecraft:diamond 10"
+  7:
+    name: "<gold><bold>JACKPOT"
+    icon: NETHERITE_INGOT
+    lines:
+      - "<green>$2.500"
+      - "<dark_purple>1x Netherite-barre"
+    commands:
+      - "eco give %player% 2500"
+      - "give %player% minecraft:netherite_ingot 1"
+
+  # ===================== UGE 2 – Dag 8-14 (1,5x) =====================
+  8:
+    name: "<green>$150"
+    icon: GOLD_NUGGET
+    lines:
+      - "<green>$150"
+    commands:
+      - "eco give %player% 150"
+  9:
+    name: "<green>$375"
+    icon: GOLD_INGOT
+    lines:
+      - "<green>$375"
+    commands:
+      - "eco give %player% 375"
+  10:
+    name: "<white>96 Jern"
+    icon: IRON_INGOT
+    lines:
+      - "<white>96x Jern"
+    commands:
+      - "give %player% minecraft:iron_ingot 96"
+  11:
+    name: "<green>$750"
+    icon: GOLD_BLOCK
+    lines:
+      - "<green>$750"
+    commands:
+      - "eco give %player% 750"
+  12:
+    name: "<green>$1.500"
+    icon: EMERALD
+    lines:
+      - "<green>$1.500"
+    commands:
+      - "eco give %player% 1500"
+  13:
+    name: "<aqua>15 Diamanter"
+    icon: DIAMOND
+    lines:
+      - "<aqua>15x Diamanter"
+    commands:
+      - "give %player% minecraft:diamond 15"
+  14:
+    name: "<gold><bold>JACKPOT"
+    icon: NETHERITE_INGOT
+    lines:
+      - "<green>$3.750"
+      - "<dark_purple>2x Netherite-barre"
+    commands:
+      - "eco give %player% 3750"
+      - "give %player% minecraft:netherite_ingot 2"
+
+  # ===================== UGE 3 – Dag 15-21 (2x) =====================
+  15:
+    name: "<green>$200"
+    icon: GOLD_NUGGET
+    lines:
+      - "<green>$200"
+    commands:
+      - "eco give %player% 200"
+  16:
+    name: "<green>$500"
+    icon: GOLD_INGOT
+    lines:
+      - "<green>$500"
+    commands:
+      - "eco give %player% 500"
+  17:
+    name: "<white>128 Jern"
+    icon: IRON_INGOT
+    lines:
+      - "<white>128x Jern"
+    commands:
+      - "give %player% minecraft:iron_ingot 128"
+  18:
+    name: "<green>$1.000"
+    icon: GOLD_BLOCK
+    lines:
+      - "<green>$1.000"
+    commands:
+      - "eco give %player% 1000"
+  19:
+    name: "<green>$2.000"
+    icon: EMERALD
+    lines:
+      - "<green>$2.000"
+    commands:
+      - "eco give %player% 2000"
+  20:
+    name: "<aqua>20 Diamanter"
+    icon: DIAMOND
+    lines:
+      - "<aqua>20x Diamanter"
+    commands:
+      - "give %player% minecraft:diamond 20"
+  21:
+    name: "<gold><bold>JACKPOT"
+    icon: NETHERITE_INGOT
+    lines:
+      - "<green>$5.000"
+      - "<dark_purple>2x Netherite-barre"
+    commands:
+      - "eco give %player% 5000"
+      - "give %player% minecraft:netherite_ingot 2"
+
+  # ===================== UGE 4 – Dag 22-28 (2,5x) =====================
+  22:
+    name: "<green>$250"
+    icon: GOLD_NUGGET
+    lines:
+      - "<green>$250"
+    commands:
+      - "eco give %player% 250"
+  23:
+    name: "<green>$625"
+    icon: GOLD_INGOT
+    lines:
+      - "<green>$625"
+    commands:
+      - "eco give %player% 625"
+  24:
+    name: "<white>160 Jern"
+    icon: IRON_INGOT
+    lines:
+      - "<white>160x Jern"
+    commands:
+      - "give %player% minecraft:iron_ingot 160"
+  25:
+    name: "<green>$1.250"
+    icon: GOLD_BLOCK
+    lines:
+      - "<green>$1.250"
+    commands:
+      - "eco give %player% 1250"
+  26:
+    name: "<green>$2.500"
+    icon: EMERALD
+    lines:
+      - "<green>$2.500"
+    commands:
+      - "eco give %player% 2500"
+  27:
+    name: "<aqua>25 Diamanter"
+    icon: DIAMOND
+    lines:
+      - "<aqua>25x Diamanter"
+    commands:
+      - "give %player% minecraft:diamond 25"
+  28:
+    name: "<gold><bold>JACKPOT"
+    icon: NETHERITE_INGOT
+    lines:
+      - "<green>$6.250"
+      - "<dark_purple>3x Netherite-barre"
+    commands:
+      - "eco give %player% 6250"
+      - "give %player% minecraft:netherite_ingot 3"
